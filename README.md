@@ -1,4 +1,4 @@
-# demand-forecasting-inventory
+# Demand-forecasting-Inventory
 Managing spare-parts inventory in service centers can be challenging. Stockouts or overstocking often occur because demand is unpredictable, even when significant investments are made in inventory. This project tackles that problem by using historical service-center data to predict weekly demand for spare parts, helping centers plan and manage inventory more effectively.
 
 The dataset includes details like invoice dates, job card dates, vehicle models, spare part names, vehicle numbers, and kilometer readings. I cleaned the data by correcting spare part names, removing service-related entries, and converting dates into a proper datetime format. Then, the data was resampled weekly to create a time series showing how many spare parts were used each week.
